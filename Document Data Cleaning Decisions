@@ -1,0 +1,14 @@
+Documented the complete data cleaning and preparation process to ensure the BMI dataset was suitable for reliable visualisation and statistical analysis.
+
+- Checked all variables for missing values using `is.na()` and `colSums()`.
+- Identified duplicate observations using `duplicated()` and reviewed whether any records required removal.
+- Examined numerical variables (Age, Height, Weight and BMI) using `summary()` to identify unusual, invalid or inconsistent values.
+- Verified variable names, data formats and data types using `str()`.
+- Reviewed potential outliers using boxplots and the Interquartile Range (IQR) method, distinguishing genuine observations from potentially incorrect values.
+- Checked that Age and BMI were stored as numeric variables and had sufficient complete observations for the planned correlation analysis.
+- Reviewed the BMI classification variable and its suitability for categorical analysis.
+- Documented all data quality checks, findings and cleaning decisions, ensuring that any corrections or removals were justified.
+- Retained the original dataset to preserve the raw data and planned to save a separate processed CSV file if modifications were necessary.
+- Organised the R code and supporting documentation to make the preparation process transparent and reproducible.
+
+These steps support the reliability, consistency and suitability of the dataset for the subsequent visualisation, Pearson correlation and Spearman correlation analyses.
