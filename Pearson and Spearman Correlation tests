@@ -1,0 +1,29 @@
+# Check distributions
+hist(bmi_data$Age,
+     main = "Distribution of Age",
+     xlab = "Age (years)")
+
+hist(bmi_data$Bmi,
+     main = "Distribution of BMI",
+     xlab = "BMI (kg/m²)")
+
+# Pearson correlation test
+pearson_result <- cor.test(
+  bmi_data$Age,
+  bmi_data$Bmi,
+  method = "pearson"
+)
+
+# Display complete test output
+print(pearson_result)
+
+# Spearman correlation for comparison
+spearman_result <- cor.test(
+  bmi_data$Age,
+  bmi_data$Bmi,
+  method = "spearman",
+  exact = FALSE
+)
+
+print(spearman_result)
+
