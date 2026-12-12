@@ -1,0 +1,10 @@
+Reviewed the structure and data types of all variables in the BMI dataset to ensure consistency and suitability for further analysis.
+
+- Used `str()` to inspect the dataset structure and identify the data type of each variable.
+- Verified that Age was stored as an integer and Height, Weight and BMI were stored as numeric variables.
+- Checked that BmiClass was stored as a character variable and considered its suitability for conversion into a factor for categorical analysis.
+- Reviewed the variable formats to identify any inconsistencies that could affect calculations, visualisations or statistical tests.
+- Ensured that Age and BMI were available in appropriate numeric formats for Pearson and Spearman correlation analysis.
+- Considered whether any data type conversions were necessary while preserving the original information.
+
+These checks help maintain data consistency and ensure that each variable is stored in a format appropriate for its intended use in the research project.
